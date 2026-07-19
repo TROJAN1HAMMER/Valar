@@ -68,6 +68,14 @@ An advanced, production-grade **Retrieval-Augmented Generation (RAG)** copilot p
        +---------------+  +---------------+  +-------+  +---------------+
 ```
 
+### Design System & UI Aesthetics
+Valar's visual interface is built with premium UI/UX design tokens and accessible aesthetics:
+- **Semantic Theme System**: Built around semantic Tailwind CSS variables declared under `:root` and `.dark` blocks in `globals.css`. Hardcoded utilities are replaced with theme-aware tokens like `bg-primary`, `bg-secondary`, `bg-tertiary`, `text-primary`, `text-secondary`, `border-default`, `card-background`, `input-background`, `button-primary`, and `button-secondary`.
+- **Typography & Radii Grid**: Spacing, margins, and paddings are standardized on a strict layout grid. Border-radii are unified (`rounded-xl` for interactive elements/cards and `rounded-2xl` for uploader/modal wrappers) to maintain design harmony.
+- **WCAG Accessibility Standards**: Custom high-contrast text ratios for `--text-secondary` (`#374151` in light, `#d1d5db` in dark mode) prevent read fatigue. Every clickable header control, chat card, input, checkbox, log delete button, and bulk drag zone supports tabbing with active outline rings (`focus-visible:ring-2 focus-visible:ring-purple-500`).
+- **Interactive States & Transitions**: Features responsive micro-interactions, custom scrollbars, and dynamic state loaders.
+
+
 ---
 
 ## 📥 Getting Started
